@@ -1,0 +1,22 @@
+{
+  "name": "can-minimum-wage-pay-for-independence",
+  "version": "1.0.0",
+  "description": "Vanilla HTML/CSS/JS + Node.js data story on minimum wage and rent burden.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node scripts/build.js",
+    "start": "node server.js"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "keywords": [
+    "minimum wage",
+    "data visualization",
+    "affordability",
+    "rent",
+    "dataset"
+  ],
+  "author": "xpuchalski",
+  "license": "MIT"
+}

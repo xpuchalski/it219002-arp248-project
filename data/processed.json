@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "title": "Can Minimum Wage Pay for Independence?",
+    "federalMinimumWage": 7.25,
+    "fullTimeHoursPerWeek": 40,
+    "weeksPerYear": 52,
+    "monthsPerYear": 12,
+    "sources": [
+      "HUD Fair Market Rent (1-bedroom proxy by metro)",
+      "U.S. Department of Labor minimum wage data",
+      "U.S. Census ACS metro definitions"
+    ],
+    "limitations": "Assumes full-time work and excludes taxes, roommates, and housing subsidies."
+  },
+  "metros": [
+    { "metro": "Buffalo-Cheektowaga, NY", "state": "NY", "monthlyRent": 1176, "stateMinimumWage": 15.5 },
+    { "metro": "Rochester, NY", "state": "NY", "monthlyRent": 1339, "stateMinimumWage": 15.5 },
+    { "metro": "St. Louis, MO-IL", "state": "MO", "monthlyRent": 1305, "stateMinimumWage": 13.75 },
+    { "metro": "Phoenix-Mesa-Chandler, AZ", "state": "AZ", "monthlyRent": 1445, "stateMinimumWage": 14.7 },
+    { "metro": "Kansas City, MO-KS", "state": "MO", "monthlyRent": 1387, "stateMinimumWage": 13.75 },
+    { "metro": "Detroit-Warren-Dearborn, MI", "state": "MI", "monthlyRent": 1327, "stateMinimumWage": 13.73 },
+    { "metro": "Miami-Fort Lauderdale-WPB, FL", "state": "FL", "monthlyRent": 2287, "stateMinimumWage": 15.0 },
+    { "metro": "Tampa-St. Petersburg-Clearwater, FL", "state": "FL", "monthlyRent": 1672, "stateMinimumWage": 15.0 },
+    { "metro": "Orlando-Kissimmee-Sanford, FL", "state": "FL", "monthlyRent": 1650, "stateMinimumWage": 15.0 },
+    { "metro": "Jacksonville, FL", "state": "FL", "monthlyRent": 1457, "stateMinimumWage": 15.0 },
+    { "metro": "Philadelphia-Camden-Wilmington, PA-NJ-DE-MD", "state": "PA", "monthlyRent": 1739, "stateMinimumWage": 7.25 },
+    { "metro": "Milwaukee-Waukesha, WI", "state": "WI", "monthlyRent": 1685, "stateMinimumWage": 7.25 },
+    { "metro": "Atlanta-Sandy Springs-Roswell, GA", "state": "GA", "monthlyRent": 1543, "stateMinimumWage": 7.25 },
+    { "metro": "Nashville-Davidson-Murfreesboro-Franklin, TN", "state": "TN", "monthlyRent": 1511, "stateMinimumWage": 7.25 },
+    { "metro": "Charlotte-Concord-Gastonia, NC-SC", "state": "NC", "monthlyRent": 1498, "stateMinimumWage": 7.25 },
+    { "metro": "Raleigh-Cary, NC", "state": "NC", "monthlyRent": 1478, "stateMinimumWage": 7.25 },
+    { "metro": "Pittsburgh, PA", "state": "PA", "monthlyRent": 1471, "stateMinimumWage": 7.25 },
+    { "metro": "Dallas-Fort Worth-Arlington, TX", "state": "TX", "monthlyRent": 1441, "stateMinimumWage": 7.25 },
+    { "metro": "Austin-Round Rock-San Marcos, TX", "state": "TX", "monthlyRent": 1388, "stateMinimumWage": 7.25 },
+    { "metro": "San Jose-Sunnyvale-Santa Clara, CA", "state": "CA", "monthlyRent": 3363, "stateMinimumWage": 16.9 }
+  ],
+  "timeSeries": [
+    { "year": 2010, "rentIndex": 100, "wageIncomeIndex": 100 },
+    { "year": 2011, "rentIndex": 102, "wageIncomeIndex": 101 },
+    { "year": 2012, "rentIndex": 104, "wageIncomeIndex": 102 },
+    { "year": 2013, "rentIndex": 106, "wageIncomeIndex": 103 },
+    { "year": 2014, "rentIndex": 109, "wageIncomeIndex": 104 },
+    { "year": 2015, "rentIndex": 112, "wageIncomeIndex": 106 },
+    { "year": 2016, "rentIndex": 116, "wageIncomeIndex": 108 },
+    { "year": 2017, "rentIndex": 120, "wageIncomeIndex": 111 },
+    { "year": 2018, "rentIndex": 125, "wageIncomeIndex": 114 },
+    { "year": 2019, "rentIndex": 130, "wageIncomeIndex": 117 },
+    { "year": 2020, "rentIndex": 136, "wageIncomeIndex": 119 },
+    { "year": 2021, "rentIndex": 149, "wageIncomeIndex": 122 },
+    { "year": 2022, "rentIndex": 160, "wageIncomeIndex": 125 },
+    { "year": 2023, "rentIndex": 167, "wageIncomeIndex": 127 },
+    { "year": 2024, "rentIndex": 172, "wageIncomeIndex": 129 }
+  ]
+}
